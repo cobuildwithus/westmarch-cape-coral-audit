@@ -1,0 +1,12 @@
+{
+  "slug": "cape-coral-audit",
+  "nodeId": "cape-coral-audit",
+  "title": "Cape Coral spending audit",
+  "shortLabel": "Cape Coral audit",
+  "question": "Where does Cape Coral's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-cape-coral-audit",
+  "benchmarkToolsSha": null
+}
